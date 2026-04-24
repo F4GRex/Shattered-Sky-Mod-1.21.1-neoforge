@@ -1,0 +1,11 @@
+{
+  "type": "shatteredsky:shattered_sky",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "shatteredsky:shattered_sky",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "preset": "minecraft:overworld"
+    }
+  }
+}

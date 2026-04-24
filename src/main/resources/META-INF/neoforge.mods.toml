@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="shatteredsky"
+version="1.0.0"
+displayName="Shattered Skies"
+description='''
+        Transform the entire Minecraft world into an endless expanse of floating
+        islands. Navigate the Abyssal Nether below, the familiar Overworld in the
+        middle, and discover the mysterious Celestial Peaks high above.
+    '''
+
+[[dependencies.shatteredsky]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.shatteredsky]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

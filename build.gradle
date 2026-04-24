@@ -1,0 +1,69 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.141'
+    id 'java'
+}
+
+// What version your mod is, and who made it
+version = '1.0.0'
+group = 'com.jenrex.shatteredsky'
+
+base {
+    archivesName = 'shatteredsky'
+}
+
+// We are using Java 21
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+neoForge {
+    // This is the NeoForge version for Minecraft 1.21.1
+    // You can find the latest at: https://projects.neoforged.net/neoforged/neoforge
+    version = "21.1.172"
+
+    // This gives us nicer names for Minecraft's internal code
+    parchment {
+        mappingsVersion = "2024.11.17"
+        minecraftVersion = "1.21.1"
+    }
+
+    // These are the ways we can launch the game from IntelliJ
+    runs {
+        // Launch the game as a normal player (with our mod loaded)
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'shatteredsky'
+        }
+
+        // Launch the game as a server (for testing multiplayer)
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'shatteredsky'
+        }
+
+        // Run data generation (we'll use this later for world gen JSON files)
+        data {
+            data()
+            programArguments.addAll '--mod', 'shatteredsky',
+                    '--all',
+                    '--output', file('src/generated/resources/').getAbsolutePath(),
+                    '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+    }
+
+    mods {
+        shatteredsky {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+dependencies {
+    // We'll add extra libraries here if we ever need them
+}
+
+// Make sure all our Java files are saved using the right text format
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

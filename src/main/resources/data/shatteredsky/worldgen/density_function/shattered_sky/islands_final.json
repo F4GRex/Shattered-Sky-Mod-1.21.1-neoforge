@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:max",
+  "argument1": {
+    "type": "minecraft:max",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": "shatteredsky:shattered_sky/island_noise_3d",
+        "argument2": "shatteredsky:shattered_sky/vertical_nether"
+      },
+      "argument2": {
+        "type": "minecraft:constant",
+        "argument": -0.5
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": "shatteredsky:shattered_sky/island_noise_3d",
+        "argument2": "shatteredsky:shattered_sky/vertical_overworld"
+      },
+      "argument2": {
+        "type": "minecraft:constant",
+        "argument": -0.5
+      }
+    }
+  },
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": "shatteredsky:shattered_sky/island_noise_3d",
+      "argument2": "shatteredsky:shattered_sky/vertical_celestial"
+    },
+    "argument2": {
+      "type": "minecraft:constant",
+      "argument": -0.7
+    }
+  }
+}

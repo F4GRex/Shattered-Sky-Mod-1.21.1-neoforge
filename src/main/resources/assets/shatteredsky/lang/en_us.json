@@ -1,0 +1,13 @@
+{
+  "itemGroup.shatteredsky": "Example Mod Tab",
+  "block.shatteredsky.example_block": "Example Block",
+  "item.shatteredsky.example_item": "Example Item",
+
+  "shatteredsky.configuration.title": "ShatteredSky Configs",
+  "shatteredsky.configuration.section.shatteredsky.common.toml": "ShatteredSky Configs",
+  "shatteredsky.configuration.section.shatteredsky.common.toml.title": "ShatteredSky Configs",
+  "shatteredsky.configuration.items": "Item List",
+  "shatteredsky.configuration.logDirtBlock": "Log Dirt Block",
+  "shatteredsky.configuration.magicNumberIntroduction": "Magic Number Text",
+  "shatteredsky.configuration.magicNumber": "Magic Number"
+}
